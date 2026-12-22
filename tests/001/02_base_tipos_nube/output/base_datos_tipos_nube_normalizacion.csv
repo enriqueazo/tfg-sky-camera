@@ -1,0 +1,12 @@
+feature,normalization_value
+mean_r,12.92153685
+mean_b,14.75004888
+std_b,4.86834319
+skewness_b,0.4215058704
+mean_r_minus_g,1.972393509
+mean_r_minus_b,7.283174029
+mean_g_minus_b,5.712248796
+glcm_energy_b,0.006233419291
+glcm_entropy_b,0.6965550356
+glcm_contrast_b,3.426212791
+glcm_homogeneity_b,0.07490492336

@@ -1,0 +1,3 @@
+imagen,tipo_estimado_luis,sza_grados,sol_x,sol_y,cobertura_propio,nota
+/Users/enriqueazofra/Projects/TFG/code/data/raw/camera/20260215/rad_20260215_120000.jpg,cirrus_cirrocumulus,56.86,174,443,0.5965,"Prueba de funcionamiento, sin referencia manual; regiones válidas diferentes"
+/Users/enriqueazofra/Projects/TFG/code/data/raw/camera/20260815/rad_20260815_120000.jpg,cirrus_cirrocumulus,40.26,285,623,0.9768,"Prueba de funcionamiento, sin referencia manual; regiones válidas diferentes"

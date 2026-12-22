@@ -1,0 +1,15 @@
+# Entorno local y cachés de Python
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Metadatos de macOS
+.DS_Store
+
+# Datos originales descargados
+/data/raw/
+
+# Láminas de trabajo (las archivadas en tests/ se versionan)
+/data/interim/laminas_cielo/*.png
