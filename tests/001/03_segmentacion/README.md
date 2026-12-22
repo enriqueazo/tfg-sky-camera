@@ -6,7 +6,7 @@ Comprobar que ambos proyectos producen máscaras de las mismas imágenes y revis
 
 ## Entradas
 
-`input/` contiene las dos imágenes originales de las 12:00 del 15 de febrero y del 15 de agosto de 2026. La base de tipos de nube es `tests/001/02_base_tipos_nube/output/base_datos_tipos_nube.csv`. Se requieren los proyectos hermanos `../lagunar-code` y `../sky-camera-cloud-analysis`; el segundo estaba limpio en el commit `095b584`. La copia local de Luis no tiene identificador Git.
+`input/` contiene las dos imágenes originales de las 12:00 del 15 de febrero y del 15 de agosto de 2026. La base de tipos de nube es `tests/001/02_base_tipos_nube/output/base_datos_tipos_nube.csv`. Se incluyen los módulos en `src/lagunar` y `src/sky_camera`; el segundo estaba limpio en el commit `095b584`. La copia local de Luis no tiene identificador Git.
 
 ## Resultados
 
@@ -18,8 +18,8 @@ Desde la carpeta `code`, tras activar `.venv` e instalar `src/requirements.txt`:
 
 ```bash
 python src/pruebas/comparar_segmentacion.py \
-  --lagunar ../lagunar-code \
-  --sky ../sky-camera-cloud-analysis \
+  --lagunar src/lagunar \
+  --sky src/sky_camera \
   --database tests/001/02_base_tipos_nube/output/base_datos_tipos_nube.csv \
   --input tests/001/03_segmentacion/input \
   --output /tmp/tfg-segmentacion-replicada

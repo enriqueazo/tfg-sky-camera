@@ -6,7 +6,7 @@ Generar una base experimental para poner en marcha el clasificador k-NN de Luis.
 
 ## Entradas
 
-`input/tipos_nube/` contiene 48 copias de las imágenes con etiquetas provisionales por clase. `input/candidatas_base.md` documenta la selección y las imágenes descartadas. Los datos no incluyen las imágenes reservadas para evaluación del 15 de febrero y 15 de agosto. La extracción requiere el código de Luis en `../lagunar-code`; es la copia local revisada, sin identificador de versión Git.
+`input/tipos_nube/` contiene 48 copias de las imágenes con etiquetas provisionales por clase. `input/candidatas_base.md` documenta la selección y las imágenes descartadas. Los datos no incluyen las imágenes reservadas para evaluación del 15 de febrero y 15 de agosto. La extracción requiere el código de Luis en `src/lagunar`; es la copia local revisada, sin identificador de versión Git.
 
 ## Reproducir
 
@@ -14,7 +14,7 @@ Desde la carpeta `code`, tras activar `.venv` e instalar `src/requirements.txt`:
 
 ```bash
 python src/pruebas/extraer_caracteristicas.py \
-  --lagunar ../lagunar-code \
+  --lagunar src/lagunar \
   --input tests/001/02_base_tipos_nube/input/tipos_nube \
   --output /tmp/tfg-base-replicada
 ```

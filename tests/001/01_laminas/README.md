@@ -6,7 +6,7 @@ Revisar visualmente la variedad de cielos por día para seleccionar imágenes. `
 
 ## Entradas
 
-Las imágenes originales están en `data/raw/camera/AAAAMMDD/`. Cada carpeta contiene JPG con fecha y hora en el nombre. No se incluyen los días completos en esta carpeta por su tamaño. Se necesita Python 3, Pillow y el script `src/utils/generar_laminas.py`.
+Las capturas seleccionadas para reproducir las láminas están en `tests/001/01_laminas/input/camera/AAAAMMDD/`. Cada carpeta contiene JPG con fecha y hora en el nombre. No se incluyen los días completos en esta carpeta por su tamaño. Se necesita Python 3, Pillow y el script `src/utils/generar_laminas.py`.
 
 ## Reproducir
 
@@ -14,7 +14,7 @@ Desde la carpeta `code` y con el entorno virtual activado según `src/README.md`
 
 ```bash
 python src/utils/generar_laminas.py \
-  --input data/raw/camera \
+  --input tests/001/01_laminas/input/camera \
   --output /tmp/tfg-laminas-replicadas \
   --count 26 --start 07:00 --end 19:30 --columns 5 --size 210
 ```
